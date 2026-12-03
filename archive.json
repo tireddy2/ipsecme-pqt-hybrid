@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-01T13:48:13.049143+00:00",
+  "timestamp": "2026-12-03T23:20:04.130481+00:00",
   "repo": "tireddy2/ipsecme-pqt-hybrid",
   "labels": [
     {
@@ -49,7 +49,40 @@
       "color": "ffffff"
     }
   ],
-  "issues": [],
+  "issues": [
+    {
+      "number": 7,
+      "id": "I_kwDORTz9HM8AAAABk0sO-Q",
+      "title": "Mention that SIGNATURE_HASH_ALGORITHMS must use the  'Identity' hash function",
+      "url": "https://github.com/tireddy2/ipsecme-pqt-hybrid/issues/7",
+      "state": "OPEN",
+      "author": "danvangeest",
+      "authorAssociation": "NONE",
+      "assignees": [],
+      "labels": [],
+      "body": "See what draft-ietf-ipsecme-ikev2-pqc-auth says about using the 'Identity' hash function, the same thing applies to composite signatures.",
+      "createdAt": "2026-12-03T10:18:47Z",
+      "updatedAt": "2026-12-03T10:18:47Z",
+      "closedAt": null,
+      "comments": []
+    },
+    {
+      "number": 8,
+      "id": "I_kwDORTz9HM8AAAABk0tq8Q",
+      "title": "State that the composite ML-DSA context string must be empty/unset",
+      "url": "https://github.com/tireddy2/ipsecme-pqt-hybrid/issues/8",
+      "state": "OPEN",
+      "author": "danvangeest",
+      "authorAssociation": "NONE",
+      "assignees": [],
+      "labels": [],
+      "body": "Similar to draft-ietf-ipsecme-ikev2-pqc-auth, the signature context must be empty:\n\n>    If the PQC signature algorithm uses a 'context' input parameter, it\n   MUST be set to an empty string.",
+      "createdAt": "2026-12-03T10:20:07Z",
+      "updatedAt": "2026-12-03T10:20:07Z",
+      "closedAt": null,
+      "comments": []
+    }
+  ],
   "pulls": [
     {
       "number": 1,
