@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-03T23:20:04.130481+00:00",
+  "timestamp": "2026-12-06T05:26:25.452396+00:00",
   "repo": "tireddy2/ipsecme-pqt-hybrid",
   "labels": [
     {
@@ -53,16 +53,16 @@
     {
       "number": 7,
       "id": "I_kwDORTz9HM8AAAABk0sO-Q",
-      "title": "Mention that SIGNATURE_HASH_ALGORITHMS must use the  'Identity' hash function",
+      "title": "Specify the SIGNATURE_HASH_ALGORITHMS values to use with the composite algorithms",
       "url": "https://github.com/tireddy2/ipsecme-pqt-hybrid/issues/7",
       "state": "OPEN",
       "author": "danvangeest",
       "authorAssociation": "NONE",
       "assignees": [],
       "labels": [],
-      "body": "See what draft-ietf-ipsecme-ikev2-pqc-auth says about using the 'Identity' hash function, the same thing applies to composite signatures.",
+      "body": "Composite signature algorithms are pre-hash algorithms, so presumably they must be used with the SIGNATURE_HASH_ALGORITHMS value.  Unfortunately there is no SHAKE-256 hash algorithm defined, which would be needed by id-MLDSA87-Ed448-SHAKE256.",
       "createdAt": "2026-12-03T10:18:47Z",
-      "updatedAt": "2026-12-03T10:18:47Z",
+      "updatedAt": "2026-12-05T00:20:50Z",
       "closedAt": null,
       "comments": []
     },
